@@ -17,6 +17,8 @@
 </template>
 
 <script setup>
+import { watch, onUnmounted } from 'vue';
+
 const props = defineProps({
   show: Boolean,
   title: String
@@ -24,18 +26,21 @@ const props = defineProps({
 
 const emit = defineEmits(['close']);
 
-// Watch for show prop changes to lock/unlock body scroll
-import { watch, onUnmounted } from 'vue';
-
 const lockScroll = (lock) => {
+  if (typeof document === 'undefined') return;
+
   const state = lock ? 'hidden' : '';
   document.body.style.overflow = state;
   document.documentElement.style.overflow = state;
 };
 
-watch(() => props.show, (newVal) => {
-  lockScroll(newVal);
-}, { immediate: true });
+watch(
+  () => props.show,
+  (newVal) => {
+    lockScroll(newVal);
+  },
+  { immediate: true }
+);
 
 onUnmounted(() => {
   lockScroll(false);

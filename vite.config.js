@@ -13,10 +13,18 @@ export default defineConfig({
     script: 'async',
     formatting: 'minify',
     async includedRoutes(paths, routes) {
-      // Base static routes
-      const staticRoutes = routes.flatMap(r => {
-        return r.path === '/blog/:slug' ? [] : [r.path]
-      });
+      // // Base static routes
+      // const staticRoutes = routes.flatMap(r => {
+      //   return r.path === '/blog/:slug' ? [] : [r.path]
+      // });
+
+      // Include only concrete routes that can be generated as static HTML.
+      const staticRoutes = routes
+        .filter(r =>
+          r.path !== '/blog/:slug' &&
+          !r.path.includes(':pathMatch')
+        )
+        .map(r => r.path);
       
       try {
         // Fetch all blog slugs from the running API server

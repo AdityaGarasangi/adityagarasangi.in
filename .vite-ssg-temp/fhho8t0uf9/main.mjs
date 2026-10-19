@@ -132,7 +132,7 @@ var _sfc_main$12 = {
 		});
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_link = resolveComponent("router-link");
-			_push(`<nav${ssrRenderAttrs(mergeProps({ class: ["navbar", { "scrolled": isScrolled.value }] }, _attrs))} data-v-c36abaa3><div class="container navbar-content" data-v-c36abaa3><a href="/" class="logo" data-v-c36abaa3> AG<span class="text-accent" data-v-c36abaa3>.</span></a><button class="mobile-toggle" aria-label="Toggle Menu" data-v-c36abaa3><i class="${ssrRenderClass(isMenuOpen.value ? "fas fa-times" : "fas fa-bars")}" data-v-c36abaa3></i></button><div class="${ssrRenderClass(["nav-links", { "active": isMenuOpen.value }])}" data-v-c36abaa3>`);
+			_push(`<nav${ssrRenderAttrs(mergeProps({ class: ["navbar", { "scrolled": isScrolled.value }] }, _attrs))} data-v-3ced5c8d><div class="container navbar-content" data-v-3ced5c8d><a href="/" class="logo" data-v-3ced5c8d> AG<span class="text-accent" data-v-3ced5c8d>.</span></a><button class="mobile-toggle" aria-label="Toggle Menu" data-v-3ced5c8d><i class="${ssrRenderClass(isMenuOpen.value ? "fas fa-times" : "fas fa-bars")}" data-v-3ced5c8d></i></button><div class="${ssrRenderClass(["nav-links", { "active": isMenuOpen.value }])}" data-v-3ced5c8d>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/side-hustles",
 				class: ["nav-item", { "active-link": isRoute("/side-hustles") }],
@@ -187,7 +187,7 @@ _sfc_main$12.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/components/Navbar.vue");
 	return _sfc_setup$12 ? _sfc_setup$12(props, ctx) : void 0;
 };
-var Navbar_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$12, [["__scopeId", "data-v-c36abaa3"]]);
+var Navbar_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$12, [["__scopeId", "data-v-3ced5c8d"]]);
 //#endregion
 //#region src/components/Footer.vue
 var _sfc_main$11 = {
@@ -197,18 +197,18 @@ var _sfc_main$11 = {
 		const currentYear = (/* @__PURE__ */ new Date()).getFullYear();
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_link = resolveComponent("router-link");
-			_push(`<footer${ssrRenderAttrs(mergeProps({ class: "site-footer" }, _attrs))} data-v-1c6873d8><div class="container footer-inner" data-v-1c6873d8><div class="footer-top" data-v-1c6873d8><div class="footer-brand" data-v-1c6873d8>`);
+			_push(`<footer${ssrRenderAttrs(mergeProps({ class: "site-footer" }, _attrs))} data-v-88a755bc><div class="container footer-inner" data-v-88a755bc><div class="footer-top" data-v-88a755bc><div class="footer-brand" data-v-88a755bc>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/",
 				class: "logo"
 			}, {
 				default: withCtx((_, _push, _parent, _scopeId) => {
-					if (_push) _push(`AG<span class="dot" data-v-1c6873d8${_scopeId}>.</span>`);
+					if (_push) _push(`AG<span class="dot" data-v-88a755bc${_scopeId}>.</span>`);
 					else return [createTextVNode("AG"), createVNode("span", { class: "dot" }, ".")];
 				}),
 				_: 1
 			}, _parent));
-			_push(`</div><div class="footer-socials" data-v-1c6873d8><a href="https://github.com/adityagarasangi" target="_blank" rel="noopener" aria-label="GitHub" data-v-1c6873d8><i class="fab fa-github" data-v-1c6873d8></i></a><a href="https://www.linkedin.com/in/adityagarasangi/" target="_blank" rel="noopener" aria-label="LinkedIn" data-v-1c6873d8><i class="fab fa-linkedin-in" data-v-1c6873d8></i></a><a href="https://x.com/adityagarasangi" target="_blank" rel="noopener" aria-label="Twitter / X" data-v-1c6873d8><i class="fab fa-x-twitter" data-v-1c6873d8></i></a><a href="https://www.instagram.com/aditya._.garasangi/" target="_blank" rel="noopener" aria-label="Instagram" data-v-1c6873d8><i class="fab fa-instagram" data-v-1c6873d8></i></a></div></div><div class="footer-bottom" data-v-1c6873d8><span class="copyright" data-v-1c6873d8>© ${ssrInterpolate(unref(currentYear))} Aditya Garasangi. All rights reserved.</span><span class="footer-note" data-v-1c6873d8>Made with <span class="heart" data-v-1c6873d8>♥</span> and way too much caffeine.</span></div></div></footer>`);
+			_push(`</div><div class="footer-socials" data-v-88a755bc><a href="https://github.com/adityagarasangi" target="_blank" rel="noopener" aria-label="GitHub" data-v-88a755bc><i class="fab fa-github" data-v-88a755bc></i></a><a href="https://www.linkedin.com/in/adityagarasangi/" target="_blank" rel="noopener" aria-label="LinkedIn" data-v-88a755bc><i class="fab fa-linkedin-in" data-v-88a755bc></i></a><a href="https://x.com/adityagarasangi" target="_blank" rel="noopener" aria-label="Twitter / X" data-v-88a755bc><i class="fab fa-x-twitter" data-v-88a755bc></i></a><a href="https://www.instagram.com/aditya._.garasangi/" target="_blank" rel="noopener" aria-label="Instagram" data-v-88a755bc><i class="fab fa-instagram" data-v-88a755bc></i></a></div></div><div class="footer-bottom" data-v-88a755bc><span class="copyright" data-v-88a755bc>© ${ssrInterpolate(unref(currentYear))} Aditya Garasangi. All rights reserved.</span><span class="footer-note" data-v-88a755bc>Made with <span class="heart" data-v-88a755bc>♥</span> and way too much caffeine.</span></div></div></footer>`);
 		};
 	}
 };
@@ -218,7 +218,7 @@ _sfc_main$11.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/components/Footer.vue");
 	return _sfc_setup$11 ? _sfc_setup$11(props, ctx) : void 0;
 };
-var Footer_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$11, [["__scopeId", "data-v-1c6873d8"]]);
+var Footer_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$11, [["__scopeId", "data-v-88a755bc"]]);
 //#endregion
 //#region src/App.vue
 var _sfc_main$10 = {
@@ -263,9 +263,9 @@ var _sfc_main$10 = {
 		});
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_view = resolveComponent("router-view");
-			_push(`<div${ssrRenderAttrs(mergeProps({ id: "app-container" }, _attrs))} data-v-b08cce63><canvas class="particles-bg" data-v-b08cce63></canvas>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ id: "app-container" }, _attrs))} data-v-2466c032><canvas class="particles-bg" data-v-2466c032></canvas>`);
 			_push(ssrRenderComponent(Navbar_default, null, null, _parent));
-			_push(`<main class="main-content" data-v-b08cce63>`);
+			_push(`<main class="main-content" data-v-2466c032>`);
 			_push(ssrRenderComponent(_component_router_view, null, {
 				default: withCtx(({ Component, route }, _push, _parent, _scopeId) => {
 					if (_push) {
@@ -293,7 +293,7 @@ _sfc_main$10.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/App.vue");
 	return _sfc_setup$10 ? _sfc_setup$10(props, ctx) : void 0;
 };
-var App_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$10, [["__scopeId", "data-v-b08cce63"]]);
+var App_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$10, [["__scopeId", "data-v-2466c032"]]);
 //#endregion
 //#region /images/pfp.jpg
 var pfp_default = "/images/pfp.jpg";
@@ -349,26 +349,26 @@ var _sfc_main$9 = {
 			}[lang] || "#6e7681";
 		};
 		return (_ctx, _push, _parent, _attrs) => {
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "project-card glass-card" }, _attrs))} data-v-2605e01d><div class="card-header" data-v-2605e01d><div class="title-group" data-v-2605e01d><h3 class="project-title" data-v-2605e01d><a${ssrRenderAttr("href", __props.project.html_url)} target="_blank" data-v-2605e01d>${ssrInterpolate(__props.project.displayName || unref(formatProjectTitle)(__props.project.name))}</a></h3>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "project-card glass-card" }, _attrs))} data-v-0e468592><div class="card-header" data-v-0e468592><div class="title-group" data-v-0e468592><h3 class="project-title" data-v-0e468592><a${ssrRenderAttr("href", __props.project.html_url)} target="_blank" data-v-0e468592>${ssrInterpolate(__props.project.displayName || unref(formatProjectTitle)(__props.project.name))}</a></h3>`);
 			if (__props.project.topics?.length) {
-				_push(`<div class="project-topics" data-v-2605e01d><!--[-->`);
+				_push(`<div class="project-topics" data-v-0e468592><!--[-->`);
 				ssrRenderList(__props.project.topics.slice(0, 3), (topic) => {
-					_push(`<span class="topic-tag" data-v-2605e01d>#${ssrInterpolate(topic)}</span>`);
+					_push(`<span class="topic-tag" data-v-0e468592>#${ssrInterpolate(topic)}</span>`);
 				});
 				_push(`<!--]--></div>`);
 			} else _push(`<!---->`);
-			_push(`</div><div class="header-actions" data-v-2605e01d><button class="icon-btn" title="Quick Look" data-v-2605e01d><i class="far fa-eye" data-v-2605e01d></i></button><a${ssrRenderAttr("href", __props.project.html_url)} target="_blank" class="icon-btn" title="View on GitHub" data-v-2605e01d><i class="fab fa-github" data-v-2605e01d></i></a></div></div><div class="project-body" data-v-2605e01d><p class="description" data-v-2605e01d>${ssrInterpolate(__props.project.description || "No description available.")}</p>`);
+			_push(`</div><div class="header-actions" data-v-0e468592><button class="icon-btn" title="Quick Look" data-v-0e468592><i class="far fa-eye" data-v-0e468592></i></button><a${ssrRenderAttr("href", __props.project.html_url)} target="_blank" class="icon-btn" title="View on GitHub" data-v-0e468592><i class="fab fa-github" data-v-0e468592></i></a></div></div><div class="project-body" data-v-0e468592><p class="description" data-v-0e468592>${ssrInterpolate(__props.project.description || "No description available.")}</p>`);
 			if (Object.keys(__props.project.languages || {}).length) {
-				_push(`<div class="tech-stack" data-v-2605e01d><div class="mini-progress-bar" data-v-2605e01d><!--[-->`);
+				_push(`<div class="tech-stack" data-v-0e468592><div class="mini-progress-bar" data-v-0e468592><!--[-->`);
 				ssrRenderList(__props.project.languages, (bytes, lang) => {
 					_push(`<span class="progress-seg" style="${ssrRenderStyle({
 						width: calculatePercentage(bytes, __props.project.languages) + "%",
 						backgroundColor: getLanguageColor(lang)
-					})}" data-v-2605e01d></span>`);
+					})}" data-v-0e468592></span>`);
 				});
-				_push(`<!--]--></div><div class="lang-labels" data-v-2605e01d><!--[-->`);
+				_push(`<!--]--></div><div class="lang-labels" data-v-0e468592><!--[-->`);
 				ssrRenderList(__props.project.languages, (bytes, lang) => {
-					_push(`<span class="lang-item" data-v-2605e01d><span class="lang-dot" style="${ssrRenderStyle({ backgroundColor: getLanguageColor(lang) })}" data-v-2605e01d></span> ${ssrInterpolate(lang)} <span class="percent" data-v-2605e01d>${ssrInterpolate(calculatePercentage(bytes, __props.project.languages))}%</span></span>`);
+					_push(`<span class="lang-item" data-v-0e468592><span class="lang-dot" style="${ssrRenderStyle({ backgroundColor: getLanguageColor(lang) })}" data-v-0e468592></span> ${ssrInterpolate(lang)} <span class="percent" data-v-0e468592>${ssrInterpolate(calculatePercentage(bytes, __props.project.languages))}%</span></span>`);
 				});
 				_push(`<!--]--></div></div>`);
 			} else _push(`<!---->`);
@@ -382,7 +382,7 @@ _sfc_main$9.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/components/ProjectCard.vue");
 	return _sfc_setup$9 ? _sfc_setup$9(props, ctx) : void 0;
 };
-var ProjectCard_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$9, [["__scopeId", "data-v-2605e01d"]]);
+var ProjectCard_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$9, [["__scopeId", "data-v-0e468592"]]);
 //#endregion
 //#region src/components/BlogCard.vue
 var _sfc_main$8 = {
@@ -406,22 +406,23 @@ var _sfc_main$8 = {
 		};
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_link = resolveComponent("router-link");
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "glass-card blog-card group" }, _attrs, ssrGetDirectiveProps(_ctx, resolveDirective("reveal"))))} data-v-3b6e9420>`);
+			const _directive_reveal = resolveDirective("reveal");
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "glass-card blog-card group" }, _attrs, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-84627e12>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: `/blog/${__props.post.slug}`,
 				class: "blog-card-link"
 			}, {
 				default: withCtx((_, _push, _parent, _scopeId) => {
 					if (_push) {
-						_push(`<div class="blog-content" data-v-3b6e9420${_scopeId}><div class="meta-top" data-v-3b6e9420${_scopeId}><span class="date" data-v-3b6e9420${_scopeId}>${ssrInterpolate(formatDate(__props.post.publishedAt))}</span><span class="read-time" data-v-3b6e9420${_scopeId}><i class="far fa-clock" data-v-3b6e9420${_scopeId}></i> ${ssrInterpolate(__props.post.readTimeInMinutes)} min read</span></div><h3 class="title group-hover:text-gradient" data-v-3b6e9420${_scopeId}>${ssrInterpolate(__props.post.title)}</h3><div class="footer-row" data-v-3b6e9420${_scopeId}>`);
+						_push(`<div class="blog-content" data-v-84627e12${_scopeId}><div class="meta-top" data-v-84627e12${_scopeId}><span class="date" data-v-84627e12${_scopeId}>${ssrInterpolate(formatDate(__props.post.publishedAt))}</span><span class="read-time" data-v-84627e12${_scopeId}><i class="far fa-clock" data-v-84627e12${_scopeId}></i> ${ssrInterpolate(__props.post.readTimeInMinutes)} min read</span></div><h3 class="title group-hover:text-gradient" data-v-84627e12${_scopeId}>${ssrInterpolate(__props.post.title)}</h3><div class="footer-row" data-v-84627e12${_scopeId}>`);
 						if (__props.post.tags?.length) {
-							_push(`<div class="tags-container" data-v-3b6e9420${_scopeId}><!--[-->`);
+							_push(`<div class="tags-container" data-v-84627e12${_scopeId}><!--[-->`);
 							ssrRenderList(__props.post.tags.slice(0, 3), (tag) => {
-								_push(`<span class="tag-pill" data-v-3b6e9420${_scopeId}>${ssrInterpolate(tag.name)}</span>`);
+								_push(`<span class="tag-pill" data-v-84627e12${_scopeId}>${ssrInterpolate(tag.name)}</span>`);
 							});
 							_push(`<!--]--></div>`);
 						} else _push(`<!---->`);
-						_push(`<span class="read-more" data-v-3b6e9420${_scopeId}>Read <i class="fas fa-arrow-right ml-1" data-v-3b6e9420${_scopeId}></i></span></div></div>`);
+						_push(`<span class="read-more" data-v-84627e12${_scopeId}>Read <i class="fas fa-arrow-right ml-1" data-v-84627e12${_scopeId}></i></span></div></div>`);
 					} else return [createVNode("div", { class: "blog-content" }, [
 						createVNode("div", { class: "meta-top" }, [createVNode("span", { class: "date" }, toDisplayString(formatDate(__props.post.publishedAt)), 1), createVNode("span", { class: "read-time" }, [createVNode("i", { class: "far fa-clock" }), createTextVNode(" " + toDisplayString(__props.post.readTimeInMinutes) + " min read", 1)])]),
 						createVNode("h3", { class: "title group-hover:text-gradient" }, toDisplayString(__props.post.title), 1),
@@ -448,7 +449,7 @@ _sfc_main$8.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/components/BlogCard.vue");
 	return _sfc_setup$8 ? _sfc_setup$8(props, ctx) : void 0;
 };
-var BlogCard_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$8, [["__scopeId", "data-v-3b6e9420"]]);
+var BlogCard_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$8, [["__scopeId", "data-v-84627e12"]]);
 //#endregion
 //#region src/views/Home.vue
 var _sfc_main$7 = {
@@ -586,7 +587,8 @@ var _sfc_main$7 = {
 			try {
 				const res = await fetch("/api/blogs?limit=4");
 				if (!res.ok) throw new Error("Failed to fetch blogs");
-				featuredBlogs.value = (await res.json()).data?.blogs || [];
+				const result = await res.json();
+				featuredBlogs.value = result.data?.blogs || [];
 			} catch (e) {
 				console.error("Failed to load blogs", e);
 			} finally {
@@ -611,21 +613,21 @@ var _sfc_main$7 = {
 		});
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_link = resolveComponent("router-link");
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "home" }, _attrs))} data-v-f32d9cd7><section id="home" class="hero" data-v-f32d9cd7><div class="glow-blob" data-v-f32d9cd7></div><div class="container hero-content" data-v-f32d9cd7><h1 class="hero-title" data-v-f32d9cd7>Hey, I&#39;m <span class="text-gradient" data-v-f32d9cd7>Aditya</span></h1>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "home" }, _attrs))} data-v-976f8e82><section id="home" class="hero" data-v-976f8e82><div class="glow-blob" data-v-976f8e82></div><div class="container hero-content" data-v-976f8e82><h1 class="hero-title" data-v-976f8e82>Hey, I&#39;m <span class="text-gradient" data-v-976f8e82>Aditya</span></h1>`);
 			if (mounted.value) {
-				_push(`<div class="hero-subtitle-container" data-v-f32d9cd7><div class="intro-text" data-v-f32d9cd7><p class="hero-subtitle" data-v-f32d9cd7>${ssrInterpolate(typedLine1.value)}`);
-				if (typingPhase.value === 1) _push(`<span class="cursor" data-v-f32d9cd7>|</span>`);
+				_push(`<div class="hero-subtitle-container" data-v-976f8e82><div class="intro-text" data-v-976f8e82><p class="hero-subtitle" data-v-976f8e82>${ssrInterpolate(typedLine1.value)}`);
+				if (typingPhase.value === 1) _push(`<span class="cursor" data-v-976f8e82>|</span>`);
 				else _push(`<!---->`);
 				_push(`</p>`);
 				if (currentIntro.value.line2 || typingPhase.value === 2) {
-					_push(`<p class="hero-subtitle" data-v-f32d9cd7>${ssrInterpolate(typedLine2.value)}`);
-					if (typingPhase.value === 2) _push(`<span class="cursor" data-v-f32d9cd7>|</span>`);
+					_push(`<p class="hero-subtitle" data-v-976f8e82>${ssrInterpolate(typedLine2.value)}`);
+					if (typingPhase.value === 2) _push(`<span class="cursor" data-v-976f8e82>|</span>`);
 					else _push(`<!---->`);
 					_push(`</p>`);
 				} else _push(`<!---->`);
 				_push(`</div></div>`);
 			} else _push(`<!---->`);
-			_push(`<div class="hero-actions" data-v-f32d9cd7>`);
+			_push(`<div class="hero-actions" data-v-976f8e82>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/side-hustles",
 				class: "btn btn-primary"
@@ -636,26 +638,26 @@ var _sfc_main$7 = {
 				}),
 				_: 1
 			}, _parent));
-			_push(`<a href="#contact" class="btn btn-secondary" data-v-f32d9cd7>Let&#39;s talk</a></div></div></section><section id="projects" data-v-f32d9cd7><div class="container" data-v-f32d9cd7><div class="section-header-row" data-v-f32d9cd7><h2 class="section-title" data-v-f32d9cd7>Side Hustles</h2>`);
+			_push(`<a href="#contact" class="btn btn-secondary" data-v-976f8e82>Let&#39;s talk</a></div></div></section><section id="projects" data-v-976f8e82><div class="container" data-v-976f8e82><div class="section-header-row" data-v-976f8e82><h2 class="section-title" data-v-976f8e82>Side Hustles</h2>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/side-hustles",
 				class: "btn-link"
 			}, {
 				default: withCtx((_, _push, _parent, _scopeId) => {
-					if (_push) _push(`View everything <i class="fas fa-arrow-right" data-v-f32d9cd7${_scopeId}></i>`);
+					if (_push) _push(`View everything <i class="fas fa-arrow-right" data-v-976f8e82${_scopeId}></i>`);
 					else return [createTextVNode("View everything "), createVNode("i", { class: "fas fa-arrow-right" })];
 				}),
 				_: 1
 			}, _parent));
 			_push(`</div>`);
 			if (loadingProjects.value) {
-				_push(`<div class="grid grid-cols-2" data-v-f32d9cd7><!--[-->`);
+				_push(`<div class="grid grid-cols-2" data-v-976f8e82><!--[-->`);
 				ssrRenderList(4, (i) => {
-					_push(`<div class="glass-card flex flex-col gap-4" data-v-f32d9cd7><div class="skeleton skeleton-title" data-v-f32d9cd7></div><div class="skeleton skeleton-text" data-v-f32d9cd7></div><div class="skeleton skeleton-text" style="${ssrRenderStyle({ "width": "80%" })}" data-v-f32d9cd7></div><div class="flex gap-4 mt-auto" data-v-f32d9cd7><div class="skeleton skeleton-pill" data-v-f32d9cd7></div><div class="skeleton skeleton-pill" data-v-f32d9cd7></div></div></div>`);
+					_push(`<div class="glass-card flex flex-col gap-4" data-v-976f8e82><div class="skeleton skeleton-title" data-v-976f8e82></div><div class="skeleton skeleton-text" data-v-976f8e82></div><div class="skeleton skeleton-text" style="${ssrRenderStyle({ "width": "80%" })}" data-v-976f8e82></div><div class="flex gap-4 mt-auto" data-v-976f8e82><div class="skeleton skeleton-pill" data-v-976f8e82></div><div class="skeleton skeleton-pill" data-v-976f8e82></div></div></div>`);
 				});
 				_push(`<!--]--></div>`);
 			} else if (featuredProjects.value.length) {
-				_push(`<div class="grid grid-cols-2" data-v-f32d9cd7><!--[-->`);
+				_push(`<div class="grid grid-cols-2" data-v-976f8e82><!--[-->`);
 				ssrRenderList(featuredProjects.value, (repo) => {
 					_push(ssrRenderComponent(ProjectCard_default, {
 						key: repo.id,
@@ -663,27 +665,27 @@ var _sfc_main$7 = {
 					}, null, _parent));
 				});
 				_push(`<!--]--></div>`);
-			} else _push(`<div class="error-msg" data-v-f32d9cd7>Failed to load projects.</div>`);
-			_push(`</div></section><section id="blogs" data-v-f32d9cd7><div class="container" data-v-f32d9cd7><div class="section-header-row" data-v-f32d9cd7><h2 class="section-title" data-v-f32d9cd7>Blogs</h2>`);
+			} else _push(`<div class="error-msg" data-v-976f8e82>Failed to load projects.</div>`);
+			_push(`</div></section><section id="blogs" data-v-976f8e82><div class="container" data-v-976f8e82><div class="section-header-row" data-v-976f8e82><h2 class="section-title" data-v-976f8e82>Blogs</h2>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/blogs",
 				class: "btn-link"
 			}, {
 				default: withCtx((_, _push, _parent, _scopeId) => {
-					if (_push) _push(`View everything <i class="fas fa-arrow-right" data-v-f32d9cd7${_scopeId}></i>`);
+					if (_push) _push(`View everything <i class="fas fa-arrow-right" data-v-976f8e82${_scopeId}></i>`);
 					else return [createTextVNode("View everything "), createVNode("i", { class: "fas fa-arrow-right" })];
 				}),
 				_: 1
 			}, _parent));
 			_push(`</div>`);
 			if (loadingBlogs.value) {
-				_push(`<div class="grid grid-cols-2" data-v-f32d9cd7><!--[-->`);
+				_push(`<div class="grid grid-cols-2" data-v-976f8e82><!--[-->`);
 				ssrRenderList(4, (i) => {
-					_push(`<div class="glass-card flex flex-col gap-4" data-v-f32d9cd7><div class="flex gap-4 mb-2" data-v-f32d9cd7><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "40px" })}" data-v-f32d9cd7></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "80px" })}" data-v-f32d9cd7></div></div><div class="skeleton skeleton-title" style="${ssrRenderStyle({ "width": "90%" })}" data-v-f32d9cd7></div><div class="flex justify-between items-center mt-auto" data-v-f32d9cd7><div class="flex gap-2" data-v-f32d9cd7><div class="skeleton skeleton-pill" data-v-f32d9cd7></div><div class="skeleton skeleton-pill" data-v-f32d9cd7></div></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "50px" })}" data-v-f32d9cd7></div></div></div>`);
+					_push(`<div class="glass-card flex flex-col gap-4" data-v-976f8e82><div class="flex gap-4 mb-2" data-v-976f8e82><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "40px" })}" data-v-976f8e82></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "80px" })}" data-v-976f8e82></div></div><div class="skeleton skeleton-title" style="${ssrRenderStyle({ "width": "90%" })}" data-v-976f8e82></div><div class="flex justify-between items-center mt-auto" data-v-976f8e82><div class="flex gap-2" data-v-976f8e82><div class="skeleton skeleton-pill" data-v-976f8e82></div><div class="skeleton skeleton-pill" data-v-976f8e82></div></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "50px" })}" data-v-976f8e82></div></div></div>`);
 				});
 				_push(`<!--]--></div>`);
 			} else if (featuredBlogs.value.length) {
-				_push(`<div class="grid grid-cols-2 blogs-grid" data-v-f32d9cd7><!--[-->`);
+				_push(`<div class="grid grid-cols-2 blogs-grid" data-v-976f8e82><!--[-->`);
 				ssrRenderList(featuredBlogs.value, (post, index) => {
 					_push(ssrRenderComponent(BlogCard_default, {
 						key: post.slug,
@@ -692,19 +694,19 @@ var _sfc_main$7 = {
 					}, null, _parent));
 				});
 				_push(`<!--]--></div>`);
-			} else _push(`<div class="text-center mt-8" data-v-f32d9cd7><p class="text-muted" style="${ssrRenderStyle({ "font-size": "1.1rem" })}" data-v-f32d9cd7>Still no blogs to show yet, but I&#39;m working on some cool stuff!</p></div>`);
-			_push(`</div></section><section id="overview" class="py-12" data-v-f32d9cd7><div class="container" data-v-f32d9cd7><div class="glass-card overview-dashboard" data-v-f32d9cd7><div class="overview-left" data-v-f32d9cd7><div class="overview-img-container" data-v-f32d9cd7><div class="overview-glow" data-v-f32d9cd7></div><img${ssrRenderAttr("src", pfp_default)} alt="Aditya" class="overview-img" data-v-f32d9cd7></div><div class="overview-intro text-center md:text-left" data-v-f32d9cd7><h3 class="text-2xl font-bold mb-3" data-v-f32d9cd7>Me, in a nutshell</h3><p class="text-muted mb-6" data-v-f32d9cd7>Just a tech enthusiast who loves diving into new technologies, sipping good coffee, and building cool things.</p>`);
+			} else _push(`<div class="text-center mt-8" data-v-976f8e82><p class="text-muted" style="${ssrRenderStyle({ "font-size": "1.1rem" })}" data-v-976f8e82>Still no blogs to show yet, but I&#39;m working on some cool stuff!</p></div>`);
+			_push(`</div></section><section id="overview" class="py-12" data-v-976f8e82><div class="container" data-v-976f8e82><div class="glass-card overview-dashboard" data-v-976f8e82><div class="overview-left" data-v-976f8e82><div class="overview-img-container" data-v-976f8e82><div class="overview-glow" data-v-976f8e82></div><img${ssrRenderAttr("src", pfp_default)} alt="Aditya" class="overview-img" data-v-976f8e82></div><div class="overview-intro text-center md:text-left" data-v-976f8e82><h3 class="text-2xl font-bold mb-3" data-v-976f8e82>Me, in a nutshell</h3><p class="text-muted mb-6" data-v-976f8e82>Just a tech enthusiast who loves diving into new technologies, sipping good coffee, and building cool things.</p>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/about",
 				class: "btn-link font-bold"
 			}, {
 				default: withCtx((_, _push, _parent, _scopeId) => {
-					if (_push) _push(`Get to know me better <i class="fas fa-arrow-right ml-1" data-v-f32d9cd7${_scopeId}></i>`);
+					if (_push) _push(`Get to know me better <i class="fas fa-arrow-right ml-1" data-v-976f8e82${_scopeId}></i>`);
 					else return [createTextVNode("Get to know me better "), createVNode("i", { class: "fas fa-arrow-right ml-1" })];
 				}),
 				_: 1
 			}, _parent));
-			_push(`</div></div><div class="overview-divider" data-v-f32d9cd7></div><div class="overview-right relative overflow-hidden" data-v-f32d9cd7><div class="absolute top-0 right-0 p-4 text-indigo-400 opacity-10 text-8xl pointer-events-none" data-v-f32d9cd7><i class="fas fa-briefcase" data-v-f32d9cd7></i></div><h3 class="text-xl font-bold mb-6 text-accent uppercase tracking-wider" data-v-f32d9cd7><i class="fas fa-satellite-dish mr-2 pulse-icon" data-v-f32d9cd7></i> What I’m up to</h3><div class="mb-6 z-10" data-v-f32d9cd7><span class="text-muted text-sm font-bold uppercase tracking-wider block mb-1" data-v-f32d9cd7>Currently working as</span><p class="text-xl font-bold" data-v-f32d9cd7>Product Engineer <span class="text-muted font-normal" data-v-f32d9cd7>@ SecurEnds</span></p></div><div class="mb-8 z-10" data-v-f32d9cd7><span class="text-muted text-sm font-bold uppercase tracking-wider block mb-1" data-v-f32d9cd7>Spending most of my time on</span><p class="text-lg" data-v-f32d9cd7>DevOps, Cloud and IaC</p></div>`);
+			_push(`</div></div><div class="overview-divider" data-v-976f8e82></div><div class="overview-right relative overflow-hidden" data-v-976f8e82><div class="absolute top-0 right-0 p-4 text-indigo-400 opacity-10 text-8xl pointer-events-none" data-v-976f8e82><i class="fas fa-briefcase" data-v-976f8e82></i></div><h3 class="text-xl font-bold mb-6 text-accent uppercase tracking-wider" data-v-976f8e82><i class="fas fa-satellite-dish mr-2 pulse-icon" data-v-976f8e82></i> What I’m up to</h3><div class="mb-6 z-10" data-v-976f8e82><span class="text-muted text-sm font-bold uppercase tracking-wider block mb-1" data-v-976f8e82>Currently working as</span><p class="text-xl font-bold" data-v-976f8e82>Product Engineer <span class="text-muted font-normal" data-v-976f8e82>@ SecurEnds</span></p></div><div class="mb-8 z-10" data-v-976f8e82><span class="text-muted text-sm font-bold uppercase tracking-wider block mb-1" data-v-976f8e82>Spending most of my time on</span><p class="text-lg" data-v-976f8e82>DevOps, Cloud and IaC</p></div>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/journey",
 				class: "btn btn-primary text-sm self-start z-10"
@@ -715,13 +717,13 @@ var _sfc_main$7 = {
 				}),
 				_: 1
 			}, _parent));
-			_push(`</div></div></div></section><section id="contact" data-v-f32d9cd7><div class="container" data-v-f32d9cd7><div class="section-header text-center mb-8" data-v-f32d9cd7><h2 class="section-title mb-4" data-v-f32d9cd7>Reach out</h2><p class="text-muted" data-v-f32d9cd7>Have a question, an opportunity, or just want to chat? Drop me a line.</p></div><div class="contact-grid" data-v-f32d9cd7><div class="glass-card contact-form-card" data-v-f32d9cd7><form data-v-f32d9cd7><input type="text"${ssrRenderAttr("value", form.value.hp)} style="${ssrRenderStyle({ "display": "none" })}" tabindex="-1" autocomplete="off" data-v-f32d9cd7><div class="form-group" data-v-f32d9cd7><label class="form-label" data-v-f32d9cd7>Name</label><input type="text"${ssrRenderAttr("value", form.value.name)} class="form-control" required data-v-f32d9cd7></div><div class="form-group" data-v-f32d9cd7><label class="form-label" data-v-f32d9cd7>Email</label><input type="email"${ssrRenderAttr("value", form.value.email)} class="form-control" required data-v-f32d9cd7></div><div class="form-group" data-v-f32d9cd7><label class="form-label" data-v-f32d9cd7>Message</label><textarea class="form-control" required data-v-f32d9cd7>${ssrInterpolate(form.value.message)}</textarea></div><button type="submit" class="btn btn-primary" style="${ssrRenderStyle({ "width": "100%" })}"${ssrIncludeBooleanAttr(formStatus.value.loading) ? " disabled" : ""} data-v-f32d9cd7>`);
-			if (formStatus.value.loading) _push(`<span data-v-f32d9cd7><i class="fas fa-circle-notch fa-spin" data-v-f32d9cd7></i> Sending...</span>`);
-			else _push(`<span data-v-f32d9cd7>Send Message</span>`);
+			_push(`</div></div></div></section><section id="contact" data-v-976f8e82><div class="container" data-v-976f8e82><div class="section-header text-center mb-8" data-v-976f8e82><h2 class="section-title mb-4" data-v-976f8e82>Reach out</h2><p class="text-muted" data-v-976f8e82>Have a question, an opportunity, or just want to chat? Drop me a line.</p></div><div class="contact-grid" data-v-976f8e82><div class="glass-card contact-form-card" data-v-976f8e82><form data-v-976f8e82><input type="text"${ssrRenderAttr("value", form.value.hp)} style="${ssrRenderStyle({ "display": "none" })}" tabindex="-1" autocomplete="off" data-v-976f8e82><div class="form-group" data-v-976f8e82><label class="form-label" data-v-976f8e82>Name</label><input type="text"${ssrRenderAttr("value", form.value.name)} class="form-control" required data-v-976f8e82></div><div class="form-group" data-v-976f8e82><label class="form-label" data-v-976f8e82>Email</label><input type="email"${ssrRenderAttr("value", form.value.email)} class="form-control" required data-v-976f8e82></div><div class="form-group" data-v-976f8e82><label class="form-label" data-v-976f8e82>Message</label><textarea class="form-control" required data-v-976f8e82>${ssrInterpolate(form.value.message)}</textarea></div><button type="submit" class="btn btn-primary" style="${ssrRenderStyle({ "width": "100%" })}"${ssrIncludeBooleanAttr(formStatus.value.loading) ? " disabled" : ""} data-v-976f8e82>`);
+			if (formStatus.value.loading) _push(`<span data-v-976f8e82><i class="fas fa-circle-notch fa-spin" data-v-976f8e82></i> Sending...</span>`);
+			else _push(`<span data-v-976f8e82>Send Message</span>`);
 			_push(`</button>`);
-			if (formStatus.value.message) _push(`<p class="${ssrRenderClass(["form-msg", formStatus.value.type])}" data-v-f32d9cd7>${ssrInterpolate(formStatus.value.message)}</p>`);
+			if (formStatus.value.message) _push(`<p class="${ssrRenderClass(["form-msg", formStatus.value.type])}" data-v-976f8e82>${ssrInterpolate(formStatus.value.message)}</p>`);
 			else _push(`<!---->`);
-			_push(`</form></div><div class="contact-info" data-v-f32d9cd7><h3 class="mb-4" data-v-f32d9cd7>Let&#39;s connect</h3><p class="text-muted mb-8" data-v-f32d9cd7>I&#39;m pretty active on email and LinkedIn. Feel free to reach out anytime.</p><div class="info-item" data-v-f32d9cd7><div class="info-icon" data-v-f32d9cd7><i class="fas fa-envelope" data-v-f32d9cd7></i></div><div data-v-f32d9cd7><span class="info-label" data-v-f32d9cd7>Email</span><a href="mailto:adityagarasangi77@gmail.com" class="info-val" data-v-f32d9cd7>adityagarasangi77@gmail.com</a></div></div><div class="info-item" data-v-f32d9cd7><div class="info-icon" data-v-f32d9cd7><i class="fab fa-linkedin" data-v-f32d9cd7></i></div><div data-v-f32d9cd7><span class="info-label" data-v-f32d9cd7>Network</span><a href="https://www.linkedin.com/in/adityagarasangi/" target="_blank" class="info-val" data-v-f32d9cd7>LinkedIn Profile</a></div></div></div></div></div></section></div>`);
+			_push(`</form></div><div class="contact-info" data-v-976f8e82><h3 class="mb-4" data-v-976f8e82>Let&#39;s connect</h3><p class="text-muted mb-8" data-v-976f8e82>I&#39;m pretty active on email and LinkedIn. Feel free to reach out anytime.</p><div class="info-item" data-v-976f8e82><div class="info-icon" data-v-976f8e82><i class="fas fa-envelope" data-v-976f8e82></i></div><div data-v-976f8e82><span class="info-label" data-v-976f8e82>Email</span><a href="mailto:adityagarasangi77@gmail.com" class="info-val" data-v-976f8e82>adityagarasangi77@gmail.com</a></div></div><div class="info-item" data-v-976f8e82><div class="info-icon" data-v-976f8e82><i class="fab fa-linkedin" data-v-976f8e82></i></div><div data-v-976f8e82><span class="info-label" data-v-976f8e82>Network</span><a href="https://www.linkedin.com/in/adityagarasangi/" target="_blank" class="info-val" data-v-976f8e82>LinkedIn Profile</a></div></div></div></div></div></section></div>`);
 		};
 	}
 };
@@ -731,7 +733,7 @@ _sfc_main$7.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/views/Home.vue");
 	return _sfc_setup$7 ? _sfc_setup$7(props, ctx) : void 0;
 };
-var Home_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$7, [["__scopeId", "data-v-f32d9cd7"]]);
+var Home_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$7, [["__scopeId", "data-v-976f8e82"]]);
 //#endregion
 //#region src/components/Modal.vue
 var _sfc_main$6 = {
@@ -745,6 +747,7 @@ var _sfc_main$6 = {
 	setup(__props, { emit: __emit }) {
 		const props = __props;
 		const lockScroll = (lock) => {
+			if (typeof document === "undefined") return;
 			const state = lock ? "hidden" : "";
 			document.body.style.overflow = state;
 			document.documentElement.style.overflow = state;
@@ -757,7 +760,7 @@ var _sfc_main$6 = {
 		});
 		return (_ctx, _push, _parent, _attrs) => {
 			if (__props.show) {
-				_push(`<div${ssrRenderAttrs(mergeProps({ class: "modal-overlay" }, _attrs))} data-v-9e07d603><div class="modal-container glass-card" data-v-9e07d603><div class="modal-header" data-v-9e07d603><h3 class="modal-title" data-v-9e07d603>${ssrInterpolate(__props.title)}</h3><button class="close-btn" data-v-9e07d603><i class="fas fa-times" data-v-9e07d603></i></button></div><div class="modal-body custom-scrollbar" data-v-9e07d603>`);
+				_push(`<div${ssrRenderAttrs(mergeProps({ class: "modal-overlay" }, _attrs))} data-v-41b74d8c><div class="modal-container glass-card" data-v-41b74d8c><div class="modal-header" data-v-41b74d8c><h3 class="modal-title" data-v-41b74d8c>${ssrInterpolate(__props.title)}</h3><button class="close-btn" data-v-41b74d8c><i class="fas fa-times" data-v-41b74d8c></i></button></div><div class="modal-body custom-scrollbar" data-v-41b74d8c>`);
 				ssrRenderSlot(_ctx.$slots, "default", {}, null, _push, _parent);
 				_push(`</div></div></div>`);
 			} else _push(`<!---->`);
@@ -770,7 +773,7 @@ _sfc_main$6.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/components/Modal.vue");
 	return _sfc_setup$6 ? _sfc_setup$6(props, ctx) : void 0;
 };
-var Modal_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$6, [["__scopeId", "data-v-9e07d603"]]);
+var Modal_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$6, [["__scopeId", "data-v-41b74d8c"]]);
 //#endregion
 //#region src/views/Projects.vue
 var _sfc_main$5 = {
@@ -809,7 +812,8 @@ var _sfc_main$5 = {
 				renderedReadme.value = marked.parse(result.data || "No documentation found.");
 			} catch (e) {
 				console.error("Failed to load README", e);
-				renderedReadme.value = `<div class="text-center py-12 text-muted">${e.message === "README not found" ? "No README.md found for this repository." : `Failed to load: ${e.message}`}</div>`;
+				const errorMsg = e.message === "README not found" ? "No README.md found for this repository." : `Failed to load: ${e.message}`;
+				renderedReadme.value = `<div class="text-center py-12 text-muted">${errorMsg}</div>`;
 			} finally {
 				loadingReadme.value = false;
 			}
@@ -821,7 +825,8 @@ var _sfc_main$5 = {
 			try {
 				const res = await fetch("/api/github/repos");
 				if (!res.ok) throw new Error("Failed to fetch repos");
-				projects.value = (await res.json()).data || [];
+				const result = await res.json();
+				projects.value = result.data || [];
 			} catch (e) {
 				console.error("Failed to load projects", e);
 			} finally {
@@ -832,15 +837,15 @@ var _sfc_main$5 = {
 			fetchProjects();
 		});
 		return (_ctx, _push, _parent, _attrs) => {
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "projects-view pt-32 pb-16" }, _attrs))} data-v-3622b479><div class="container text-center mb-12" data-v-3622b479><h1 class="section-title mb-4" data-v-3622b479>Side Hustles</h1><p class="text-muted" data-v-3622b479>Exploring my latest repositories, experiments, and contributions</p></div><div class="container" data-v-3622b479>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "projects-view pt-32 pb-16" }, _attrs))} data-v-11981358><div class="container text-center mb-12" data-v-11981358><h1 class="section-title mb-4" data-v-11981358>Side Hustles</h1><p class="text-muted" data-v-11981358>Exploring my latest repositories, experiments, and contributions</p></div><div class="container" data-v-11981358>`);
 			if (loading.value) {
-				_push(`<div class="grid grid-cols-2" data-v-3622b479><!--[-->`);
+				_push(`<div class="grid grid-cols-2" data-v-11981358><!--[-->`);
 				ssrRenderList(6, (i) => {
-					_push(`<div class="glass-card flex flex-col gap-4" data-v-3622b479><div class="skeleton skeleton-title" data-v-3622b479></div><div class="skeleton skeleton-text" data-v-3622b479></div><div class="skeleton skeleton-text" style="${ssrRenderStyle({ "width": "80%" })}" data-v-3622b479></div><div class="flex gap-4 mt-auto" data-v-3622b479><div class="skeleton skeleton-pill" data-v-3622b479></div><div class="skeleton skeleton-pill" data-v-3622b479></div></div></div>`);
+					_push(`<div class="glass-card flex flex-col gap-4" data-v-11981358><div class="skeleton skeleton-title" data-v-11981358></div><div class="skeleton skeleton-text" data-v-11981358></div><div class="skeleton skeleton-text" style="${ssrRenderStyle({ "width": "80%" })}" data-v-11981358></div><div class="flex gap-4 mt-auto" data-v-11981358><div class="skeleton skeleton-pill" data-v-11981358></div><div class="skeleton skeleton-pill" data-v-11981358></div></div></div>`);
 				});
 				_push(`<!--]--></div>`);
 			} else if (projects.value.length) {
-				_push(`<div class="grid grid-cols-2" data-v-3622b479><!--[-->`);
+				_push(`<div class="grid grid-cols-2" data-v-11981358><!--[-->`);
 				ssrRenderList(projects.value, (repo) => {
 					_push(ssrRenderComponent(ProjectCard_default, {
 						key: repo.id,
@@ -849,7 +854,7 @@ var _sfc_main$5 = {
 					}, null, _parent));
 				});
 				_push(`<!--]--></div>`);
-			} else _push(`<div class="text-center text-red-400" data-v-3622b479>Failed to load projects.</div>`);
+			} else _push(`<div class="text-center text-red-400" data-v-11981358>Failed to load projects.</div>`);
 			_push(`</div>`);
 			_push(ssrRenderComponent(Modal_default, {
 				show: showReadmeModal.value,
@@ -857,9 +862,10 @@ var _sfc_main$5 = {
 				onClose: closeModal
 			}, {
 				default: withCtx((_, _push, _parent, _scopeId) => {
-					if (_push) if (loadingReadme.value) _push(`<div class="text-center py-12" data-v-3622b479${_scopeId}><i class="fas fa-spinner fa-spin fa-3x text-accent mb-4" data-v-3622b479${_scopeId}></i><p class="text-muted" data-v-3622b479${_scopeId}>Fetching documentation from GitHub...</p></div>`);
-					else _push(`<div class="markdown-body" data-v-3622b479${_scopeId}>${renderedReadme.value ?? ""}</div>`);
-					else return [loadingReadme.value ? (openBlock(), createBlock("div", {
+					if (_push) {
+						if (loadingReadme.value) _push(`<div class="text-center py-12" data-v-11981358${_scopeId}><i class="fas fa-spinner fa-spin fa-3x text-accent mb-4" data-v-11981358${_scopeId}></i><p class="text-muted" data-v-11981358${_scopeId}>Fetching documentation from GitHub...</p></div>`);
+						else _push(`<div class="markdown-body" data-v-11981358${_scopeId}>${renderedReadme.value ?? ""}</div>`);
+					} else return [loadingReadme.value ? (openBlock(), createBlock("div", {
 						key: 0,
 						class: "text-center py-12"
 					}, [createVNode("i", { class: "fas fa-spinner fa-spin fa-3x text-accent mb-4" }), createVNode("p", { class: "text-muted" }, "Fetching documentation from GitHub...")])) : (openBlock(), createBlock("div", {
@@ -880,7 +886,7 @@ _sfc_main$5.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/views/Projects.vue");
 	return _sfc_setup$5 ? _sfc_setup$5(props, ctx) : void 0;
 };
-var Projects_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$5, [["__scopeId", "data-v-3622b479"]]);
+var Projects_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$5, [["__scopeId", "data-v-11981358"]]);
 //#endregion
 //#region src/views/Blogs.vue
 var _sfc_main$4 = {
@@ -932,25 +938,25 @@ var _sfc_main$4 = {
 			fetchBlogs();
 		});
 		return (_ctx, _push, _parent, _attrs) => {
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "blogs-view pt-32 pb-16" }, _attrs))} data-v-260da31c><div class="container text-center mb-12" data-v-260da31c><h1 class="section-title mb-4" data-v-260da31c>All Blogs</h1><p class="text-muted" data-v-260da31c>Documenting my journey, experiences, and learnings in tech.</p></div><div class="container" data-v-260da31c>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "blogs-view pt-32 pb-16" }, _attrs))} data-v-cc46806c><div class="container text-center mb-12" data-v-cc46806c><h1 class="section-title mb-4" data-v-cc46806c>All Blogs</h1><p class="text-muted" data-v-cc46806c>Documenting my journey, experiences, and learnings in tech.</p></div><div class="container" data-v-cc46806c>`);
 			if (allTags.value.length) {
-				_push(`<div class="tag-filter-bar mb-8" data-v-260da31c><button class="${ssrRenderClass([{ active: activeTag.value === null }, "tag-filter-btn"])}" data-v-260da31c>All</button><!--[-->`);
+				_push(`<div class="tag-filter-bar mb-8" data-v-cc46806c><button class="${ssrRenderClass([{ active: activeTag.value === null }, "tag-filter-btn"])}" data-v-cc46806c>All</button><!--[-->`);
 				ssrRenderList(allTags.value, (tag) => {
-					_push(`<button class="${ssrRenderClass([{ active: activeTag.value === tag }, "tag-filter-btn"])}" data-v-260da31c>${ssrInterpolate(tag)}</button>`);
+					_push(`<button class="${ssrRenderClass([{ active: activeTag.value === tag }, "tag-filter-btn"])}" data-v-cc46806c>${ssrInterpolate(tag)}</button>`);
 				});
 				_push(`<!--]--></div>`);
 			} else _push(`<!---->`);
 			if (loading.value) {
-				_push(`<div class="blogs-list max-w-3xl mx-auto flex flex-col gap-6" data-v-260da31c><!--[-->`);
+				_push(`<div class="blogs-list max-w-3xl mx-auto flex flex-col gap-6" data-v-cc46806c><!--[-->`);
 				ssrRenderList(5, (i) => {
-					_push(`<div class="glass-card flex flex-col gap-4" style="${ssrRenderStyle({ "padding": "1.5rem 2rem" })}" data-v-260da31c><div class="flex gap-4 mb-2" data-v-260da31c><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "80px" })}" data-v-260da31c></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "60px" })}" data-v-260da31c></div></div><div class="skeleton skeleton-title" style="${ssrRenderStyle({
+					_push(`<div class="glass-card flex flex-col gap-4" style="${ssrRenderStyle({ "padding": "1.5rem 2rem" })}" data-v-cc46806c><div class="flex gap-4 mb-2" data-v-cc46806c><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "80px" })}" data-v-cc46806c></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "60px" })}" data-v-cc46806c></div></div><div class="skeleton skeleton-title" style="${ssrRenderStyle({
 						"width": "90%",
 						"height": "2rem"
-					})}" data-v-260da31c></div><div class="flex justify-between items-center mt-2" data-v-260da31c><div class="flex gap-2" data-v-260da31c><div class="skeleton skeleton-pill" data-v-260da31c></div><div class="skeleton skeleton-pill" data-v-260da31c></div><div class="skeleton skeleton-pill" data-v-260da31c></div></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "60px" })}" data-v-260da31c></div></div></div>`);
+					})}" data-v-cc46806c></div><div class="flex justify-between items-center mt-2" data-v-cc46806c><div class="flex gap-2" data-v-cc46806c><div class="skeleton skeleton-pill" data-v-cc46806c></div><div class="skeleton skeleton-pill" data-v-cc46806c></div><div class="skeleton skeleton-pill" data-v-cc46806c></div></div><div class="skeleton skeleton-pill" style="${ssrRenderStyle({ "width": "60px" })}" data-v-cc46806c></div></div></div>`);
 				});
 				_push(`<!--]--></div>`);
 			} else if (filteredBlogs.value.length) {
-				_push(`<div class="blogs-list max-w-3xl mx-auto flex flex-col gap-6" data-v-260da31c><!--[-->`);
+				_push(`<div class="blogs-list max-w-3xl mx-auto flex flex-col gap-6" data-v-cc46806c><!--[-->`);
 				ssrRenderList(filteredBlogs.value, (post) => {
 					_push(ssrRenderComponent(BlogCard_default, {
 						key: post.slug,
@@ -959,18 +965,18 @@ var _sfc_main$4 = {
 				});
 				_push(`<!--]-->`);
 				if (hasMore.value && !activeTag.value) {
-					_push(`<div class="text-center mt-8 mb-4" data-v-260da31c><button class="btn btn-primary"${ssrIncludeBooleanAttr(loadingMore.value) ? " disabled" : ""} data-v-260da31c>`);
-					if (loadingMore.value) _push(`<span data-v-260da31c><i class="fas fa-spinner fa-spin mr-2" data-v-260da31c></i> Loading...</span>`);
-					else _push(`<span data-v-260da31c>Load More</span>`);
+					_push(`<div class="text-center mt-8 mb-4" data-v-cc46806c><button class="btn btn-primary"${ssrIncludeBooleanAttr(loadingMore.value) ? " disabled" : ""} data-v-cc46806c>`);
+					if (loadingMore.value) _push(`<span data-v-cc46806c><i class="fas fa-spinner fa-spin mr-2" data-v-cc46806c></i> Loading...</span>`);
+					else _push(`<span data-v-cc46806c>Load More</span>`);
 					_push(`</button></div>`);
 				} else _push(`<!---->`);
 				_push(`</div>`);
 			} else {
-				_push(`<div class="text-center mt-8" data-v-260da31c><p class="text-muted" style="${ssrRenderStyle({ "font-size": "1.1rem" })}" data-v-260da31c>`);
-				if (activeTag.value) _push(`<span data-v-260da31c>No posts tagged &quot;<strong data-v-260da31c>${ssrInterpolate(activeTag.value)}</strong>&quot; yet.</span>`);
-				else _push(`<span data-v-260da31c>Still no blogs to show yet, but I&#39;m working on some cool stuff!</span>`);
+				_push(`<div class="text-center mt-8" data-v-cc46806c><p class="text-muted" style="${ssrRenderStyle({ "font-size": "1.1rem" })}" data-v-cc46806c>`);
+				if (activeTag.value) _push(`<span data-v-cc46806c>No posts tagged &quot;<strong data-v-cc46806c>${ssrInterpolate(activeTag.value)}</strong>&quot; yet.</span>`);
+				else _push(`<span data-v-cc46806c>Still no blogs to show yet, but I&#39;m working on some cool stuff!</span>`);
 				_push(`</p>`);
-				if (activeTag.value) _push(`<button class="btn btn-secondary mt-4" data-v-260da31c>Clear filter</button>`);
+				if (activeTag.value) _push(`<button class="btn btn-secondary mt-4" data-v-cc46806c>Clear filter</button>`);
 				else _push(`<!---->`);
 				_push(`</div>`);
 			}
@@ -984,7 +990,7 @@ _sfc_main$4.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/views/Blogs.vue");
 	return _sfc_setup$4 ? _sfc_setup$4(props, ctx) : void 0;
 };
-var Blogs_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$4, [["__scopeId", "data-v-260da31c"]]);
+var Blogs_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$4, [["__scopeId", "data-v-cc46806c"]]);
 //#endregion
 //#region src/views/BlogRead.vue
 var _sfc_main$3 = {
@@ -1019,7 +1025,8 @@ var _sfc_main$3 = {
 			try {
 				const res = await fetch(`/api/blogs/${slug}`);
 				if (!res.ok) throw new Error();
-				post.value = (await res.json()).data;
+				const result = await res.json();
+				post.value = result.data;
 			} catch (e) {
 				console.error(e);
 			} finally {
@@ -1034,7 +1041,10 @@ var _sfc_main$3 = {
 		});
 		const updateProgress = () => {
 			const h = document.documentElement;
-			readingProgress.value = (h.scrollTop || document.body.scrollTop) / ((h.scrollHeight || document.body.scrollHeight) - h.clientHeight) * 100;
+			const st = h.scrollTop || document.body.scrollTop;
+			const sh = h.scrollHeight || document.body.scrollHeight;
+			const ch = h.clientHeight;
+			readingProgress.value = st / (sh - ch) * 100;
 		};
 		onMounted(() => {
 			fetchPost();
@@ -1043,26 +1053,26 @@ var _sfc_main$3 = {
 		onUnmounted(() => window.removeEventListener("scroll", updateProgress));
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_link = resolveComponent("router-link");
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "blog-read-view" }, _attrs))} data-v-ad057493><div class="ambient-glow" data-v-ad057493></div><div class="container blog-container" data-v-ad057493>`);
-			if (loading.value) _push(`<div class="loading-screen" data-v-ad057493><div class="luxury-loader" data-v-ad057493></div><p data-v-ad057493>Polishing the story...</p></div>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "blog-read-view" }, _attrs))} data-v-ace14226><div class="ambient-glow" data-v-ace14226></div><div class="container blog-container" data-v-ace14226>`);
+			if (loading.value) _push(`<div class="loading-screen" data-v-ace14226><div class="luxury-loader" data-v-ace14226></div><p data-v-ace14226>Polishing the story...</p></div>`);
 			else if (post.value) {
-				_push(`<article class="post-canvas" data-v-ad057493><header class="post-hero" data-v-ad057493>`);
-				if (post.value.tags?.length) _push(`<div class="post-topic" data-v-ad057493><span class="topic-tag" data-v-ad057493>${ssrInterpolate(post.value.tags[0].name)}</span></div>`);
+				_push(`<article class="post-canvas" data-v-ace14226><header class="post-hero" data-v-ace14226>`);
+				if (post.value.tags?.length) _push(`<div class="post-topic" data-v-ace14226><span class="topic-tag" data-v-ace14226>${ssrInterpolate(post.value.tags[0].name)}</span></div>`);
 				else _push(`<!---->`);
-				_push(`<h1 class="hero-title" data-v-ad057493>${ssrInterpolate(post.value.title)}</h1><div class="hero-meta glass" data-v-ad057493><div class="meta-author-group" data-v-ad057493><img${ssrRenderAttr("src", pfp_default)} alt="Aditya" class="meta-pfp" data-v-ad057493><div class="meta-name-stack" data-v-ad057493><span class="m-name" data-v-ad057493>Aditya Garasangi</span><span class="m-date" data-v-ad057493>${ssrInterpolate(formatDate(post.value.publishedAt))}</span></div></div><div class="meta-divider" data-v-ad057493></div><div class="meta-stats" data-v-ad057493><span class="m-read-time" data-v-ad057493>${ssrInterpolate(post.value.readTimeInMinutes)} MIN READ</span></div></div></header><section class="post-body-wrap" data-v-ad057493><div class="markdown-body premium-content" data-v-ad057493>${compiledMarkdown.value ?? ""}</div></section><footer class="post-finish" data-v-ad057493><div class="finish-callout glass" data-v-ad057493><div class="callout-header" data-v-ad057493><div class="callout-icon" data-v-ad057493><i class="fas fa-pencil-alt" data-v-ad057493></i></div><h3 data-v-ad057493>Thought this was interesting?</h3></div><p data-v-ad057493>Share this article with your friends and colleagues</p><div class="callout-footer" data-v-ad057493><div class="social-row" data-v-ad057493><button class="social-circle" title="Copy Link" data-v-ad057493><i class="fas fa-link" data-v-ad057493></i></button><a${ssrRenderAttr("href", `https://twitter.com/intent/tweet?text=${encodeURIComponent(post.value.title)}&url=${encodeURIComponent(currentUrl.value)}`)} target="_blank" class="social-circle twitter" data-v-ad057493><i class="fab fa-x-twitter" data-v-ad057493></i></a><a${ssrRenderAttr("href", `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl.value)}`)} target="_blank" class="social-circle linkedin" data-v-ad057493><i class="fab fa-linkedin-in" data-v-ad057493></i></a></div>`);
+				_push(`<h1 class="hero-title" data-v-ace14226>${ssrInterpolate(post.value.title)}</h1><div class="hero-meta glass" data-v-ace14226><div class="meta-author-group" data-v-ace14226><img${ssrRenderAttr("src", pfp_default)} alt="Aditya" class="meta-pfp" data-v-ace14226><div class="meta-name-stack" data-v-ace14226><span class="m-name" data-v-ace14226>Aditya Garasangi</span><span class="m-date" data-v-ace14226>${ssrInterpolate(formatDate(post.value.publishedAt))}</span></div></div><div class="meta-divider" data-v-ace14226></div><div class="meta-stats" data-v-ace14226><span class="m-read-time" data-v-ace14226>${ssrInterpolate(post.value.readTimeInMinutes)} MIN READ</span></div></div></header><section class="post-body-wrap" data-v-ace14226><div class="markdown-body premium-content" data-v-ace14226>${compiledMarkdown.value ?? ""}</div></section><footer class="post-finish" data-v-ace14226><div class="finish-callout glass" data-v-ace14226><div class="callout-header" data-v-ace14226><div class="callout-icon" data-v-ace14226><i class="fas fa-pencil-alt" data-v-ace14226></i></div><h3 data-v-ace14226>Thought this was interesting?</h3></div><p data-v-ace14226>Share this article with your friends and colleagues</p><div class="callout-footer" data-v-ace14226><div class="social-row" data-v-ace14226><button class="social-circle" title="Copy Link" data-v-ace14226><i class="fas fa-link" data-v-ace14226></i></button><a${ssrRenderAttr("href", `https://twitter.com/intent/tweet?text=${encodeURIComponent(post.value.title)}&url=${encodeURIComponent(currentUrl.value)}`)} target="_blank" class="social-circle twitter" data-v-ace14226><i class="fab fa-x-twitter" data-v-ace14226></i></a><a${ssrRenderAttr("href", `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl.value)}`)} target="_blank" class="social-circle linkedin" data-v-ace14226><i class="fab fa-linkedin-in" data-v-ace14226></i></a></div>`);
 				_push(ssrRenderComponent(_component_router_link, {
 					to: "/blogs",
 					class: "finish-back-btn"
 				}, {
 					default: withCtx((_, _push, _parent, _scopeId) => {
-						if (_push) _push(` All Stories <i class="fas fa-arrow-right ml-2" data-v-ad057493${_scopeId}></i>`);
+						if (_push) _push(` All Stories <i class="fas fa-arrow-right ml-2" data-v-ace14226${_scopeId}></i>`);
 						else return [createTextVNode(" All Stories "), createVNode("i", { class: "fas fa-arrow-right ml-2" })];
 					}),
 					_: 1
 				}, _parent));
 				_push(`</div></div></footer></article>`);
 			} else {
-				_push(`<div class="post-not-found" data-v-ad057493><i class="fas fa-wind text-6xl opacity-10 mb-8" data-v-ad057493></i><h2 data-v-ad057493>Story not found</h2><p class="text-muted mb-8" data-v-ad057493>This article has been moved or deleted.</p>`);
+				_push(`<div class="post-not-found" data-v-ace14226><i class="fas fa-wind text-6xl opacity-10 mb-8" data-v-ace14226></i><h2 data-v-ace14226>Story not found</h2><p class="text-muted mb-8" data-v-ace14226>This article has been moved or deleted.</p>`);
 				_push(ssrRenderComponent(_component_router_link, {
 					to: "/blogs",
 					class: "btn btn-primary"
@@ -1076,7 +1086,7 @@ var _sfc_main$3 = {
 				_push(`</div>`);
 			}
 			_push(`</div>`);
-			if (toast.value.show) _push(`<div class="luxury-toast" data-v-ad057493><div class="toast-content" data-v-ad057493><i class="fas fa-check-circle" data-v-ad057493></i><span data-v-ad057493>${ssrInterpolate(toast.value.message)}</span></div></div>`);
+			if (toast.value.show) _push(`<div class="luxury-toast" data-v-ace14226><div class="toast-content" data-v-ace14226><i class="fas fa-check-circle" data-v-ace14226></i><span data-v-ace14226>${ssrInterpolate(toast.value.message)}</span></div></div>`);
 			else _push(`<!---->`);
 			_push(`</div>`);
 		};
@@ -1088,7 +1098,7 @@ _sfc_main$3.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/views/BlogRead.vue");
 	return _sfc_setup$3 ? _sfc_setup$3(props, ctx) : void 0;
 };
-var BlogRead_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$3, [["__scopeId", "data-v-ad057493"]]);
+var BlogRead_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$3, [["__scopeId", "data-v-ace14226"]]);
 //#endregion
 //#region src/views/Journey.vue
 var _sfc_main$2 = {
@@ -1104,7 +1114,7 @@ var _sfc_main$2 = {
 		});
 		return (_ctx, _push, _parent, _attrs) => {
 			const _directive_reveal = resolveDirective("reveal");
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "journey-view pt-32 pb-16" }, _attrs))} data-v-cff4141e><div class="container text-center mb-20" data-v-cff4141e><h1${ssrRenderAttrs(mergeProps({ class: "section-title mb-4" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e>My Journey</h1><p${ssrRenderAttrs(mergeProps({ class: "text-muted" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e>The milestones, experiences, and certifications that shaped my path.</p></div><div class="container" data-v-cff4141e><div class="timeline-wrapper" data-v-cff4141e><div class="timeline-line" data-v-cff4141e></div><div class="timeline-events" data-v-cff4141e><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass work" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>Aug 2025 - Present</span><span class="event-tag work" data-v-cff4141e>Experience</span></div><h3 class="event-title" data-v-cff4141e>Product Engineer (Trainee)</h3><p class="event-subtitle" data-v-cff4141e>SecurEnds Software</p><div class="event-location" data-v-cff4141e><i class="fas fa-map-marker-alt" data-v-cff4141e></i> Bengaluru, Karnataka, India </div><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Working as a DevOps Engineer, focusing on infrastructure automation and CI/CD pipelines.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass edu" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>Dec 2021 - May 2025</span><span class="event-tag edu" data-v-cff4141e>Education</span></div><h3 class="event-title" data-v-cff4141e>B.E. Computer Science</h3><p class="event-subtitle" data-v-cff4141e>Jain College of Engineering</p><div class="event-location" data-v-cff4141e><i class="fas fa-map-marker-alt" data-v-cff4141e></i> Belagavi, Karnataka, India </div><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Graduated with 8.40 <small data-v-cff4141e>CGPA</small><br data-v-cff4141e>Focused on core software engineering principles and cloud computing.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass cert" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>Dec 2024 - Dec 2027</span><span class="event-tag cert" data-v-cff4141e>Certification</span></div><h3 class="event-title" data-v-cff4141e>AWS Certified Cloud Practitioner</h3><p class="event-subtitle" data-v-cff4141e>Amazon Web Services</p><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Validated foundational cloud knowledge and AWS service ecosystem expertise.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass cert" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>2024</span><span class="event-tag cert" data-v-cff4141e>Certification</span></div><h3 class="event-title" data-v-cff4141e>AWS CLF-C02 Course</h3><p class="event-subtitle" data-v-cff4141e>Udemy</p><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Deep-dived into AWS architecture and security best practices.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass cert" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>2023</span><span class="event-tag cert" data-v-cff4141e>Certification</span></div><h3 class="event-title" data-v-cff4141e>Django Masterclass</h3><p class="event-subtitle" data-v-cff4141e>Udemy</p><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Mastered backend development using Python and the Django framework.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass edu" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>Jun 2021</span><span class="event-tag edu" data-v-cff4141e>Education</span></div><h3 class="event-title" data-v-cff4141e>Pre-University</h3><p class="event-subtitle" data-v-cff4141e>Mahesh PU College</p><div class="event-location" data-v-cff4141e><i class="fas fa-map-marker-alt" data-v-cff4141e></i> Hubballi, Karnataka, India </div><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Completed pre-university education with a focus on Science and Mathematics.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-cff4141e><div class="event-dot" data-v-cff4141e></div><div class="event-card glass edu" data-v-cff4141e><div class="event-header" data-v-cff4141e><span class="event-date" data-v-cff4141e>Jun 2019</span><span class="event-tag edu" data-v-cff4141e>Education</span></div><h3 class="event-title" data-v-cff4141e>High School</h3><p class="event-subtitle" data-v-cff4141e>Oriental High School</p><div class="event-location" data-v-cff4141e><i class="fas fa-map-marker-alt" data-v-cff4141e></i> Hubballi, Karnataka, India </div><div class="event-body" data-v-cff4141e><p data-v-cff4141e>Completed High School, establishing a strong academic foundation for higher education.</p></div></div></div></div></div></div></div>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "journey-view pt-32 pb-16" }, _attrs))} data-v-c7bad559><div class="container text-center mb-20" data-v-c7bad559><h1${ssrRenderAttrs(mergeProps({ class: "section-title mb-4" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559>My Journey</h1><p${ssrRenderAttrs(mergeProps({ class: "text-muted" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559>The milestones, experiences, and certifications that shaped my path.</p></div><div class="container" data-v-c7bad559><div class="timeline-wrapper" data-v-c7bad559><div class="timeline-line" data-v-c7bad559></div><div class="timeline-events" data-v-c7bad559><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass work" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>Aug 2025 - Present</span><span class="event-tag work" data-v-c7bad559>Experience</span></div><h3 class="event-title" data-v-c7bad559>Product Engineer (Trainee)</h3><p class="event-subtitle" data-v-c7bad559>SecurEnds Software</p><div class="event-location" data-v-c7bad559><i class="fas fa-map-marker-alt" data-v-c7bad559></i> Bengaluru, Karnataka, India </div><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Working as a DevOps Engineer, focusing on infrastructure automation and CI/CD pipelines.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass edu" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>Dec 2021 - May 2025</span><span class="event-tag edu" data-v-c7bad559>Education</span></div><h3 class="event-title" data-v-c7bad559>B.E. Computer Science</h3><p class="event-subtitle" data-v-c7bad559>Jain College of Engineering</p><div class="event-location" data-v-c7bad559><i class="fas fa-map-marker-alt" data-v-c7bad559></i> Belagavi, Karnataka, India </div><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Graduated with 8.40 <small data-v-c7bad559>CGPA</small><br data-v-c7bad559>Focused on core software engineering principles and cloud computing.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass cert" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>Dec 2024 - Dec 2027</span><span class="event-tag cert" data-v-c7bad559>Certification</span></div><h3 class="event-title" data-v-c7bad559>AWS Certified Cloud Practitioner</h3><p class="event-subtitle" data-v-c7bad559>Amazon Web Services</p><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Validated foundational cloud knowledge and AWS service ecosystem expertise.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass cert" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>2024</span><span class="event-tag cert" data-v-c7bad559>Certification</span></div><h3 class="event-title" data-v-c7bad559>AWS CLF-C02 Course</h3><p class="event-subtitle" data-v-c7bad559>Udemy</p><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Deep-dived into AWS architecture and security best practices.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass cert" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>2023</span><span class="event-tag cert" data-v-c7bad559>Certification</span></div><h3 class="event-title" data-v-c7bad559>Django Masterclass</h3><p class="event-subtitle" data-v-c7bad559>Udemy</p><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Mastered backend development using Python and the Django framework.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass edu" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>Jun 2021</span><span class="event-tag edu" data-v-c7bad559>Education</span></div><h3 class="event-title" data-v-c7bad559>Pre-University</h3><p class="event-subtitle" data-v-c7bad559>Mahesh PU College</p><div class="event-location" data-v-c7bad559><i class="fas fa-map-marker-alt" data-v-c7bad559></i> Hubballi, Karnataka, India </div><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Completed pre-university education with a focus on Science and Mathematics.</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "timeline-event" }, ssrGetDirectiveProps(_ctx, _directive_reveal)))} data-v-c7bad559><div class="event-dot" data-v-c7bad559></div><div class="event-card glass edu" data-v-c7bad559><div class="event-header" data-v-c7bad559><span class="event-date" data-v-c7bad559>Jun 2019</span><span class="event-tag edu" data-v-c7bad559>Education</span></div><h3 class="event-title" data-v-c7bad559>High School</h3><p class="event-subtitle" data-v-c7bad559>Oriental High School</p><div class="event-location" data-v-c7bad559><i class="fas fa-map-marker-alt" data-v-c7bad559></i> Hubballi, Karnataka, India </div><div class="event-body" data-v-c7bad559><p data-v-c7bad559>Completed High School, establishing a strong academic foundation for higher education.</p></div></div></div></div></div></div></div>`);
 		};
 	}
 };
@@ -1114,7 +1124,7 @@ _sfc_main$2.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/views/Journey.vue");
 	return _sfc_setup$2 ? _sfc_setup$2(props, ctx) : void 0;
 };
-var Journey_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$2, [["__scopeId", "data-v-cff4141e"]]);
+var Journey_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$2, [["__scopeId", "data-v-c7bad559"]]);
 //#endregion
 //#region src/views/About.vue
 var _sfc_main$1 = {
@@ -1129,7 +1139,7 @@ var _sfc_main$1 = {
 			}]
 		});
 		return (_ctx, _push, _parent, _attrs) => {
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "about-view" }, _attrs))} data-v-ca887013><div class="container about-canvas" data-v-ca887013><header class="about-hero fade-in" data-v-ca887013><h1 class="about-title" data-v-ca887013>Aditya Garasangi</h1><p class="about-subtitle" data-v-ca887013>DevOps Engineer &amp; Cybersecurity Enthusiast</p></header><div class="about-content fade-in-delayed" data-v-ca887013><div class="story-section" data-v-ca887013><p class="lead" data-v-ca887013>just a tiny corner of the internet that feels a little like home.</p><p data-v-ca887013>This is my little spot on the web - somewhere to dump my posts, projects, random experiments, half-baked notes, and whatever else I feel like sharing. I&#39;m an engineer by day, explorer by… also day, honestly.</p><p data-v-ca887013>When I&#39;m not working, you&#39;ll probably find me deep in a rabbit hole of music or memes, accidentally staying up till 2am doomscrolling (we&#39;ve all been there), or watching &quot;just one more episode&quot; of a sitcom - which always, <em data-v-ca887013>always</em> turns into four.</p><p data-v-ca887013>Oh, and I take Bangalore&#39;s biryani scene very seriously. Like, embarrassingly seriously. Some people collect stamps or experiences - I collect &quot;bro you HAVE to try this place&quot; recommendations. My list keeps growing and I have zero regrets.</p><p data-v-ca887013>Still figuring a lot of things out as I go, but honestly? That&#39;s the fun part.</p><p class="footer-note" data-v-ca887013>Glad you made it here. Stay as long as you like 🙂</p></div><div class="about-footer-nav" data-v-ca887013><div class="nav-group" data-v-ca887013><span class="nav-label" data-v-ca887013>Connect</span><div class="nav-links" data-v-ca887013><a href="https://linkedin.com/in/adityagarasangi" target="_blank" data-v-ca887013>LinkedIn</a><span class="nav-sep" data-v-ca887013>•</span><a href="https://github.com/adityagarasangi" target="_blank" data-v-ca887013>GitHub</a><span class="nav-sep" data-v-ca887013>•</span><a href="https://twitter.com/adityagarasangi" target="_blank" data-v-ca887013>Twitter</a></div></div><div class="nav-group" data-v-ca887013><span class="nav-label" data-v-ca887013>Inquiries</span><a href="mailto:adityagarasangi77@gmail.com" class="email-link" data-v-ca887013>adityagarasangi77@gmail.com</a></div><div class="nav-group" data-v-ca887013><span class="nav-label" data-v-ca887013>Credentials</span><a href="https://drive.google.com/file/d/1aaov9G2PWMhvER-yXzbksmCdQOC_4XbK/view?usp=sharing" target="_blank" class="email-link" data-v-ca887013>View Resume</a></div></div></div></div></div>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "about-view" }, _attrs))} data-v-befcb55e><div class="container about-canvas" data-v-befcb55e><header class="about-hero fade-in" data-v-befcb55e><h1 class="about-title" data-v-befcb55e>Aditya Garasangi</h1><p class="about-subtitle" data-v-befcb55e>DevOps Engineer &amp; Cybersecurity Enthusiast</p></header><div class="about-content fade-in-delayed" data-v-befcb55e><div class="story-section" data-v-befcb55e><p class="lead" data-v-befcb55e>just a tiny corner of the internet that feels a little like home.</p><p data-v-befcb55e>This is my little spot on the web - somewhere to dump my posts, projects, random experiments, half-baked notes, and whatever else I feel like sharing. I&#39;m an engineer by day, explorer by… also day, honestly.</p><p data-v-befcb55e>When I&#39;m not working, you&#39;ll probably find me deep in a rabbit hole of music or memes, accidentally staying up till 2am doomscrolling (we&#39;ve all been there), or watching &quot;just one more episode&quot; of a sitcom - which always, <em data-v-befcb55e>always</em> turns into four.</p><p data-v-befcb55e>Oh, and I take Bangalore&#39;s biryani scene very seriously. Like, embarrassingly seriously. Some people collect stamps or experiences - I collect &quot;bro you HAVE to try this place&quot; recommendations. My list keeps growing and I have zero regrets.</p><p data-v-befcb55e>Still figuring a lot of things out as I go, but honestly? That&#39;s the fun part.</p><p class="footer-note" data-v-befcb55e>Glad you made it here. Stay as long as you like 🙂</p></div><div class="about-footer-nav" data-v-befcb55e><div class="nav-group" data-v-befcb55e><span class="nav-label" data-v-befcb55e>Connect</span><div class="nav-links" data-v-befcb55e><a href="https://linkedin.com/in/adityagarasangi" target="_blank" data-v-befcb55e>LinkedIn</a><span class="nav-sep" data-v-befcb55e>•</span><a href="https://github.com/adityagarasangi" target="_blank" data-v-befcb55e>GitHub</a><span class="nav-sep" data-v-befcb55e>•</span><a href="https://twitter.com/adityagarasangi" target="_blank" data-v-befcb55e>Twitter</a></div></div><div class="nav-group" data-v-befcb55e><span class="nav-label" data-v-befcb55e>Inquiries</span><a href="mailto:adityagarasangi77@gmail.com" class="email-link" data-v-befcb55e>adityagarasangi77@gmail.com</a></div><div class="nav-group" data-v-befcb55e><span class="nav-label" data-v-befcb55e>Credentials</span><a href="https://drive.google.com/file/d/1aaov9G2PWMhvER-yXzbksmCdQOC_4XbK/view?usp=sharing" target="_blank" class="email-link" data-v-befcb55e>View Resume</a></div></div></div></div></div>`);
 		};
 	}
 };
@@ -1139,7 +1149,7 @@ _sfc_main$1.setup = (props, ctx) => {
 	(ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("src/views/About.vue");
 	return _sfc_setup$1 ? _sfc_setup$1(props, ctx) : void 0;
 };
-var About_default = /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main$1, [["__scopeId", "data-v-ca887013"]]);
+var About_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main$1, [["__scopeId", "data-v-befcb55e"]]);
 //#endregion
 //#region src/views/NotFound.vue
 var _sfc_main = {
@@ -1148,7 +1158,7 @@ var _sfc_main = {
 	setup(__props) {
 		return (_ctx, _push, _parent, _attrs) => {
 			const _component_router_link = resolveComponent("router-link");
-			_push(`<div${ssrRenderAttrs(mergeProps({ class: "not-found" }, _attrs))} data-v-41272dbd><div class="glow-blob" data-v-41272dbd></div><div class="container nf-content" data-v-41272dbd><div class="nf-code" data-v-41272dbd>404</div><h1 class="nf-title" data-v-41272dbd>You seem lost.</h1><p class="nf-subtitle" data-v-41272dbd>This page doesn&#39;t exist — or maybe it did and I deleted it. Either way, it&#39;s not here anymore.</p><div class="nf-actions" data-v-41272dbd>`);
+			_push(`<div${ssrRenderAttrs(mergeProps({ class: "not-found" }, _attrs))} data-v-6c145900><div class="glow-blob" data-v-6c145900></div><div class="container nf-content" data-v-6c145900><div class="nf-code" data-v-6c145900>404</div><h1 class="nf-title" data-v-6c145900>You seem lost.</h1><p class="nf-subtitle" data-v-6c145900>This page doesn&#39;t exist — or maybe it did and I deleted it. Either way, it&#39;s not here anymore.</p><div class="nf-actions" data-v-6c145900>`);
 			_push(ssrRenderComponent(_component_router_link, {
 				to: "/",
 				class: "btn btn-primary"
@@ -1215,7 +1225,7 @@ var routes = [
 	{
 		path: "/:pathMatch(.*)*",
 		name: "NotFound",
-		component: /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main, [["__scopeId", "data-v-41272dbd"]])
+		component: /* @__PURE__ */ _plugin_vue_export_helper_default(_sfc_main, [["__scopeId", "data-v-6c145900"]])
 	}
 ];
 var scrollBehavior = (to, from, savedPosition) => {
